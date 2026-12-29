@@ -23,7 +23,7 @@ require_once __DIR__ . '/sess_auth.php';
   <link rel="stylesheet" href="<?= e(base_url) ?>plugins/jqvmap/jqvmap.min.css">
   <!-- Theme style -->
   <link rel="stylesheet" href="<?= e(base_url) ?>dist/css/adminlte.css">
-  <link rel="stylesheet" href="<?= e(base_url) ?>dist/css/custom.css">
+  <link rel="stylesheet" href="<?= e(base_url) ?>dist/css/custom.css?v=3">
   <!-- overlayScrollbars -->
   <link rel="stylesheet" href="<?= e(base_url) ?>plugins/overlayScrollbars/css/OverlayScrollbars.min.css">
   <!-- Daterange picker -->

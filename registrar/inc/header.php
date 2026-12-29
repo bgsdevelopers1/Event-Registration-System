@@ -21,7 +21,7 @@ require_once __DIR__ . '/sess_auth.php';
   <link rel="stylesheet" href="<?= e(base_url) ?>plugins/icheck-bootstrap/icheck-bootstrap.min.css">
   <!-- Theme style -->
   <link rel="stylesheet" href="<?= e(base_url) ?>dist/css/adminlte.css">
-  <link rel="stylesheet" href="<?= e(base_url) ?>dist/css/custom.css">
+  <link rel="stylesheet" href="<?= e(base_url) ?>dist/css/custom.css?v=3">
   <!-- SweetAlert2 -->
   <link rel="stylesheet" href="<?= e(base_url) ?>plugins/sweetalert2-theme-bootstrap-4/bootstrap-4.min.css">
 
