@@ -1,0 +1,13 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+README.md
+schema.sql
+render.yaml
+*.log
+.vscode
+.idea
+Thumbs.db
+.DS_Store
